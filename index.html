@@ -1,0 +1,7 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Pun Generator</title>
+<style>body{font-family:system-ui,sans-serif;max-width:40rem;margin:3rem auto;padding:0 1rem;line-height:1.6}button{font-size:1rem;padding:.5rem 1rem}#j{font-size:1.25rem;min-height:4rem}</style></head>
+<body><h1>Pun Generator</h1><p id="j">Press the button.</p><button onclick="go()">Another one</button>
+<p><a href="privacy.html">Privacy policy</a></p>
+<script>let J=[];fetch('jokes.txt').then(r=>r.text()).then(t=>{J=t.trim().split('\n');go()});function go(){if(J.length)document.getElementById('j').textContent=J[Math.floor(Math.random()*J.length)]}</script>
+</body></html>
