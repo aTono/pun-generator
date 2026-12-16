@@ -1,9 +1,7 @@
 # Privacy policy
 
-This is a personal project with a single user, its owner.
+This site tells puns. That is all it does.
 
-- It collects no personal data from anyone.
-- It uses no analytics, no cookies and no tracking.
-- Where it connects to a Google account, it is only the owner's own account, and nothing is shared with anyone else.
-
-Access granted to it can be removed at any time at https://myaccount.google.com/permissions.
+- It collects no personal data.
+- It uses no cookies, no analytics and no tracking.
+- The only thing it takes from you is a groan.
